@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+:root{
+    --cell_size:40px;
+}
+*{
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(157, 201, 237);
+}
+.ebanat{
+    color:rgb(37, 235, 129);
+    font-size:20px;
+     font-family: "Inter", sans-serif;
+     display: flex;
+     
+}
+.playground{
+    margin:70px auto;
+    display:grid;
+    grid-template-columns: repeat(10,var(--cell_size));
+    grid-template-rows: repeat(10,var(--cell_size));
+    border:2px solid rgb(29, 33, 43);
+    /* border-radius: 10px; */
+
+}
+.playground:hover{
+    transform:scale(1.1)
+}
+.play{
+    background-color: rgb(0, 255, 153);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid rgb(25, 26, 29);
+    cursor: pointer;
+}
+
+.hero{
+    background-color: rgb(212, 111, 192);
+}
