@@ -15,10 +15,12 @@ body{
     font-size:20px;
      font-family: "Inter", sans-serif;
      display: flex;
-     
+     flex-direction: column;
+     align-items: center;
+
 }
 .playground{
-    margin:70px auto;
+    margin:70px auto 40px;
     display:grid;
     grid-template-columns: repeat(10,var(--cell_size));
     grid-template-rows: repeat(10,var(--cell_size));
@@ -40,4 +42,23 @@ body{
 
 .hero{
     background-color: rgb(212, 111, 192);
+}
+.keyboard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:10px;
+}
+button{
+    background-color: purple;
+    color:white;
+    border: 4px solid black;    
+    font-size:30px;
+    padding:10px;
+}
+button:hover{
+    transform:scale(1.2)
+}
+.hero_current{
+    background-color: rgb(119, 0, 255);
 }
